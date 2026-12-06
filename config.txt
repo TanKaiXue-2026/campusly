@@ -1,0 +1,7 @@
+# Campusly online demo settings. No API key here: AI features use the Java fallback.
+AI_PROVIDER=ilmu
+API_KEY=
+AI_MODEL=ilmu-glm-5.3-flash
+AI_DAILY_LIMIT=0
+PORT=8090
+DEMO_ADMIN=0

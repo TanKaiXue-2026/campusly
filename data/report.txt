@@ -1,0 +1,27 @@
+===== CAMPUSLY REPORT =====
+Generated: 2026-12-01 12:37:10 by admin
+
+Users
+  Students: 9
+  Admins  : 1
+
+Posts (total 14)
+  Teams      : 8 (8 open)
+  Lost items : 1 (1 not returned)
+  Found items: 2 (2 not returned)
+  For sale   : 3 (3 available)
+  Pending join requests: 1
+  Teams formed (confirmed): 0
+
+Competitions
+  Total: 5 (3 waiting for verification)
+
+Spectrum
+  Courses saved: 3
+  Assignments  : 4
+  Weekly classes in timetables: 5
+
+Campus assistant
+  FAQ entries: 6
+  AI replies today: 0
+  AI replies total: 0
