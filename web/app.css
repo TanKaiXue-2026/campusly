@@ -127,7 +127,7 @@ body.hub-dragging .hub-main, body.hub-dragging .hub-main * { cursor: grabbing !i
 body:has(.hub-main) #app-bg { opacity: 0; }   /* the hub draws its own 3D sky that turns with the camera */
 body.pov-first .hub-main, body.pov-first .hub-main * { cursor: none; }
 body.pov-first .hub-main .hub-ui a, body.pov-first .hub-main .hub-ui button { cursor: pointer; }
-.hud { pointer-events: none; position: absolute; top: 210px; left: clamp(16px, 3vw, 40px); width: min(290px, calc(100vw - 32px)); padding: 15px 18px; border-radius: 18px; background: rgba(5, 5, 16, .9); backdrop-filter: blur(20px); border: 1px solid var(--c); box-shadow: 0 0 36px color-mix(in srgb, var(--c) 22%, transparent); animation: rise .2s ease-out; }
+.hud { pointer-events: none; position: absolute; top: 228px; left: clamp(16px, 3vw, 40px); width: min(290px, calc(100vw - 32px)); padding: 15px 18px; border-radius: 18px; background: rgba(5, 5, 16, .9); backdrop-filter: blur(20px); border: 1px solid var(--c); box-shadow: 0 0 36px color-mix(in srgb, var(--c) 22%, transparent); animation: rise .2s ease-out; }
 .hud .code { font-family: var(--mono); font-size: 10px; letter-spacing: .2em; text-transform: uppercase; color: var(--c); display: flex; justify-content: space-between; align-items: center; gap: 8px; }
 .hud h2 { font-size: 24px; font-weight: 900; margin: 6px 0 0; }
 .hud .feat { font-family: var(--mono); font-size: 10px; letter-spacing: .1em; text-transform: uppercase; color: rgba(255, 255, 255, .5); margin-top: 2px; }

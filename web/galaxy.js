@@ -343,7 +343,10 @@ const Galaxy = (() => {
     if (!cam.drag) return;
     cam.drag = null; document.body.classList.remove('hub-dragging');
   }
-  function onDbl(e) { if (!inUi(e)) cam.reset = true; }
+  function onDbl(e) {   // double-click: back to the front view (and do not leave a word selected)
+    if (inUi(e)) return;
+    cam.reset = true; const sel = window.getSelection && window.getSelection(); if (sel) sel.removeAllRanges();
+  }
   window.addEventListener('pointermove', onDrag);
   window.addEventListener('pointerup', onUp);
   window.addEventListener('pointercancel', onUp);
